@@ -1,0 +1,1988 @@
+[
+  {
+    "clan_name": "O'Neill",
+    "origin": "Ulster (Tyrone)",
+    "original_motto": "Lamh Dearg Érin",
+    "motto_language": "Irish Gaelic",
+    "english_translation": "The Red Hand of Ireland",
+    "dynasty": "Uí Néill",
+    "founding_era": "10th century (from Niall Glúndub)",
+    "chiefs_seat": "Dungannon Castle, County Tyrone",
+    "surname_irish": "Ó Néill",
+    "principal_territory": "Tír Eoghain (modern Tyrone, parts of Londonderry and Antrim)",
+    "notable_figures": [
+      "Hugh O'Neill, Earl of Tyrone (c.1550-1616) - Leader of Nine Years' War",
+      "Niall Glúndub (d.919) - High King of Ireland",
+      "Domnall ua Néill (d.980) - High King of Ireland",
+      "Brian MacNeill Óg (d.1574) - The O'Neill"
+    ]
+  },
+  {
+    "clan_name": "O'Brien",
+    "origin": "Thomond (Clare)",
+    "original_motto": "Lamh Laidir in Uachthar",
+    "motto_language": "Irish Gaelic",
+    "english_translation": "The Strong Hand Uppermost",
+    "dynasty": "Dál gCais",
+    "founding_era": "10th century (from Brian Boru)",
+    "chiefs_seat": "Dromoland Castle, County Clare",
+    "surname_irish": "Ó Briain",
+    "principal_territory": "Kingdom of Thomond (modern County Clare, parts of Limerick and Tipperary)",
+    "notable_figures": [
+      "Brian Boru (941-1014) - High King of Ireland, killed at Battle of Clontarf",
+      "Donnchad mac Briain (d.1064) - High King of Ireland",
+      "Toirdelbach Ua Briain (1009-1086) - High King of Ireland",
+      "Muirchertach Ua Briain (1050-1119) - High King of Ireland",
+      "Murchadh Carrach Ó Briain (d.1551) - Last King of Thomond, 1st Earl of Thomond"
+    ]
+  },
+  {
+    "clan_name": "MacCarthy",
+    "origin": "Desmond (Cork/Kerry)",
+    "original_motto": "Forti et Fideli Nihil Difficile",
+    "motto_language": "Latin",
+    "english_translation": "Nothing is difficult for the brave and faithful",
+    "dynasty": "Eóganachta",
+    "founding_era": "11th century (from Carthach, d.1045)",
+    "chiefs_seat": "Killarney Castle (MacCarthy Mór), Blarney Castle (MacCarthy Muskerry), Kilbrittain Castle (MacCarthy Reagh)",
+    "surname_irish": "Mac Cárthaigh",
+    "principal_territory": "Kingdom of Desmond (Cork and Kerry counties)",
+    "notable_figures": [
+      "Carthach (d.1045) - Eóganacht Chaisil king, founder of dynasty",
+      "Tadhg mac Carthaigh (d.1124) - First King of Desmond",
+      "Diarmait MacCarthaigh (d.1185) - King of Desmond",
+      "Cormac MacCarthy (13th century) - Built first Blarney Castle",
+      "Donal Roe MacCarthy (c.1262-1302) - Prince of Desmond"
+    ]
+  },
+  {
+    "clan_name": "O'Sullivan",
+    "origin": "Cork/Kerry",
+    "original_motto": "Abu",
+    "motto_language": "Irish Gaelic",
+    "english_translation": "To Victory",
+    "dynasty": "Eóganachta (Cenél Fíngin branch)",
+    "founding_era": "9th century (from Súileabhán mac Maolura, born 834)",
+    "chiefs_seat": "Dunkerron Castle near Kenmare (O'Sullivan Mór), Dunboy Castle, Beara Peninsula (O'Sullivan Beare)",
+    "surname_irish": "Ó Súilleabháin",
+    "principal_territory": "O'Sullivan Mór: South Kerry around Kenmare; O'Sullivan Beare: Beara Peninsula (Cork/Kerry border)",
+    "notable_figures": [
+      "Donal Cam O'Sullivan Beare (1561-1618) - Last independent ruler, led the famous 1603 march to Leitrim",
+      "Owen O'Sullivan (16th century) - Knighted by Queen Elizabeth I",
+      "Philip O'Sullivan Beare (1590-1660) - Historian and author",
+      "Daniel O'Sullivan (1760-1815) - Military leader"
+    ]
+  },
+  {
+    "clan_name": "FitzGerald",
+    "origin": "Norman invasion (Limerick/Kildare)",
+    "original_motto": "Crom A Boo",
+    "motto_language": "Anglo-Norman/Irish",
+    "english_translation": "Crom Forever",
+    "dynasty": "Cambro-Norman (Geraldines)",
+    "founding_era": "1169 (Norman invasion period)",
+    "chiefs_seat": "Maynooth Castle (Kildare FitzGeralds), Adare Manor (Desmond FitzGeralds), Glin Castle (Knights of Glin)",
+    "surname_irish": "Mac Gearailt",
+    "principal_territory": "Kildare (Earls of Kildare, Dukes of Leinster), Desmond (Earls of Desmond), West Limerick (Knights of Glin)",
+    "notable_figures": [
+      "Maurice FitzGerald (c.1100-1176) - Lord of Lanstephan, Norman invasion leader",
+      "Gerald FitzMaurice, 1st Earl of Desmond (d.1398)",
+      "Gearóid Mór FitzGerald, 8th Earl of Kildare (1456-1513) - 'The Great Earl'",
+      "Silken Thomas FitzGerald (1513-1537) - Led rebellion against Henry VIII",
+      "James FitzGerald, 1st Duke of Leinster (1722-1773)"
+    ]
+  },
+  {
+    "clan_name": "Murphy",
+    "origin": "Wexford/Cork",
+    "original_motto": "Fortis et Hospitalis",
+    "motto_language": "Latin",
+    "english_translation": "Brave and Hospitable",
+    "dynasty": "Uí Cheinnselaig (Leinster branch), Eóganachta (Munster branch)",
+    "founding_era": "11th century (from Murchadha)",
+    "chiefs_seat": "Castle Ellis, Wexford (Leinster branch), Muskerry region, Cork (Munster branch)",
+    "surname_irish": "Ó Murchadha / Mac Murchadha",
+    "principal_territory": "Barony of Ballaghkeen, Wexford; Barony of Muskerry, Cork",
+    "notable_figures": [
+      "Rev. John Murphy (1753-1798) - Catholic priest, leader in 1798 Rising",
+      "Rev. Michael Murphy (1767-1798) - Catholic priest, died in 1798 Rising",
+      "Flaherty O'Murphy - Chief of Banagh, Donegal",
+      "Domhnall Dall Ua Murchadha (d.1127) - 'Chief sage of Leinster'"
+    ]
+  },
+  {
+    "clan_name": "Kelly",
+    "origin": "Galway/Mayo",
+    "original_motto": "Turris Fortis Mihi Deus",
+    "motto_language": "Latin",
+    "english_translation": "God is my strong tower",
+    "dynasty": "Uí Fiachrach",
+    "founding_era": "7th century (from Guaire the Hospitable)",
+    "chiefs_seat": "Cloghballymore Castle, Killeenavarra parish, Galway",
+    "surname_irish": "Mac Giolla Cheallaigh / Ó Ceallaigh",
+    "principal_territory": "Uí Maine territory, East Galway; parts of Mayo",
+    "notable_figures": [
+      "Guaire the Hospitable (d.663) - King of Connacht, ancestor",
+      "Ceallach - Saint, patron of the family name",
+      "Various O'Kelly kings of Ui Maine"
+    ]
+  },
+  {
+    "clan_name": "Ryan",
+    "origin": "Limerick/Tipperary",
+    "original_motto": "Malo Mori Quam Foedari",
+    "motto_language": "Latin",
+    "english_translation": "I would rather die than be disgraced",
+    "dynasty": "Uí Fidgenti",
+    "founding_era": "13th-14th century (settled in Owney from Leinster)",
+    "chiefs_seat": "Cragg Castle, County Tipperary (destroyed 15th century)",
+    "surname_irish": "Ó Maoilriain (O'Mulryan) / Ó Riain",
+    "principal_territory": "Baronies of Owney (Tipperary) and Owneybeg (Limerick)",
+    "notable_figures": [
+      "William Ryan - Surrendered Barony of Owney O'Mulrian to Crown in 1610",
+      "Philip O'Dwyer - Last clan chief, captured Cashel during Cromwellian wars",
+      "Multiple chiefs of Owney territory"
+    ]
+  },
+  {
+    "clan_name": "Walsh",
+    "origin": "Norman invasion (Mayo/Kilkenny)",
+    "original_motto": "Noli Irritare Leonem",
+    "motto_language": "Latin",
+    "english_translation": "Do not rouse the lions",
+    "dynasty": "Cambro-Norman (multiple origins)",
+    "founding_era": "1169-1172 (Norman invasion period)",
+    "chiefs_seat": "Castlehowel, Kilkenny; Ballykileavan, Laois; Various castles in Mayo",
+    "surname_irish": "Breathnach",
+    "principal_territory": "Walsh Mountains, Kilkenny; Tirawley, Mayo; Various southeastern counties",
+    "notable_figures": [
+      "Haylen Brenach (Philip the Welshman's son) - One of 1172 invaders",
+      "Walynus (1169) - Progenitor of Mayo Walshes",
+      "Rev. Peter Walsh (1618-1688) - Author of 'The Loyal Romonstrance'",
+      "Rev. William John Walsh (1841-1921) - Archbishop of Dublin"
+    ]
+  },
+  {
+    "clan_name": "O'Connor",
+    "origin": "Connacht (Roscommon)",
+    "original_motto": "Ó Dhia gach aon Cabhair",
+    "motto_language": "Irish Gaelic",
+    "english_translation": "From God comes every help",
+    "dynasty": "Uí Briúin",
+    "founding_era": "9th century (from Conchobhar, d.882)",
+    "chiefs_seat": "Clonalis House, Castlerea; Cruachan (ancient royal site)",
+    "surname_irish": "Ó Conchobhair",
+    "principal_territory": "Kingdom of Connacht (Roscommon, parts of Galway, Mayo, Sligo)",
+    "notable_figures": [
+      "Tairrdelbach Ua Conchobair (1088-1156) - High King of Ireland",
+      "Ruaidrí Ua Conchobair (c.1115-1198) - Last High King of Ireland",
+      "Cathal Crovderg O'Connor (d.1224) - King of Connacht",
+      "Conchobhar (d.882) - Eponymous ancestor, King of Connacht"
+    ]
+  },
+  {
+    "clan_name": "Doyle",
+    "origin": "Southeast Ireland (Wexford)",
+    "original_motto": "Fortitudine Vincit",
+    "motto_language": "Latin",
+    "english_translation": "He conquers by fortitude",
+    "dynasty": "Laigin (Norse-Gaelic origins)",
+    "founding_era": "9th-10th century (pre-Norman, from Norse settlers)",
+    "chiefs_seat": "Arklow area, County Wicklow",
+    "surname_irish": "Ó Dubhghaill",
+    "principal_territory": "Counties Wexford, Wicklow, Carlow, Dublin (Leinster seaboard)",
+    "notable_figures": [
+      "DubhGilla (851 AD) - Son of Bruadar, King of Idrone",
+      "Eoghan O DubhGaill (1291) - Recorded in Waterford",
+      "Various leaders in 1798 Rebellion"
+    ]
+  },
+  {
+    "clan_name": "Byrne",
+    "origin": "Leinster (Kildare)",
+    "original_motto": "Bua nó Bás",
+    "motto_language": "Irish Gaelic",
+    "english_translation": "Victory or Death",
+    "dynasty": "Uí Dúnlainge",
+    "founding_era": "11th century (from Bran mac Máelmórda)",
+    "chiefs_seat": "Ballinacor, County Wicklow",
+    "surname_irish": "Ó Broin",
+    "principal_territory": "Críoch Branach (Wicklow Mountains), originally Kildare plains",
+    "notable_figures": [
+      "Bran mac Máelmórda (d.1052) - King of Leinster, ancestor",
+      "Fiach McHugh O'Byrne (1534-1597) - Lord of Ranelagh, defeated Earl Grey at Glenmalure 1580",
+      "Hugh O'Byrne (d.1580s) - Supported Earl of Desmond during rebellions",
+      "Myles Byrne (1780-1862) - Leader of 1798 Rebellion"
+    ]
+  },
+  {
+    "clan_name": "O'Donnell",
+    "origin": "Donegal (Tyrconnell)",
+    "original_motto": "Rí Ó Domhnaill Abú",
+    "motto_language": "Irish Gaelic",
+    "english_translation": "King O'Donnell Forever",
+    "dynasty": "Cenél Conaill",
+    "founding_era": "5th century (from Conall Gulban), dominant from 13th century",
+    "chiefs_seat": "Donegal Castle, County Donegal",
+    "surname_irish": "Ó Domhnaill / Ó Dónaill",
+    "principal_territory": "Kingdom of Tyrconnell (modern County Donegal, parts of Fermanagh, Sligo, Leitrim)",
+    "notable_figures": [
+      "Red Hugh O'Donnell (1571-1602) - Prince of Tyrconnell, leader in Nine Years' War",
+      "Rory O'Donnell, 1st Earl of Tyrconnell (1575-1608) - Flight of the Earls participant",
+      "Manus O'Donnell (1490-1563) - King of Tyrconnell, participated in surrender and regrant",
+      "Gofraidh Ó Domhnaill (13th century) - First chieftain of the dynasty"
+    ]
+  },
+  {
+    "clan_name": "Burke",
+    "origin": "Norman (Connacht/Mayo)",
+    "original_motto": "Ung Roy, Ung Foy, Ung Loy",
+    "motto_language": "Old French/Norman",
+    "english_translation": "One King, One Faith, One Law",
+    "dynasty": "de Burgh (Hiberno-Norman)",
+    "founding_era": "1170s (Norman invasion period)",
+    "chiefs_seat": "Various castles in Connacht - Clanricarde, Mayo territories",
+    "surname_irish": "de Búrca",
+    "principal_territory": "Clanricarde (South Connacht), Mayo (North Connacht)",
+    "notable_figures": [
+      "William de Burgh (d.1205) - Lord of Connacht",
+      "Walter de Burgh, Earl of Ulster (d.1271)",
+      "Richard Óg de Burgh (14th century) - Ancestor of Clanricarde Burkes",
+      "Edmund Albanach Burke - Ancestor of Mayo Burkes"
+    ]
+  },
+  {
+    "clan_name": "O'Malley",
+    "origin": "Mayo (Connacht)",
+    "original_motto": "Terra Marique Potens",
+    "motto_language": "Latin",
+    "english_translation": "Powerful by land and sea",
+    "dynasty": "Muintir Mhaolmhaedhóg",
+    "founding_era": "11th century",
+    "chiefs_seat": "Castles on Clew Bay and Achill Island, Mayo",
+    "surname_irish": "Ó Máille",
+    "principal_territory": "Umhall (Murrisk), Clew Bay area, County Mayo",
+    "notable_figures": [
+      "Grace O'Malley (c.1530-1603) - The Pirate Queen, sea captain and clan leader",
+      "Owen O'Malley (16th century) - Father of Grace O'Malley",
+      "Various O'Malley sea captains and traders"
+    ]
+  },
+  {
+    "clan_name": "Lynch",
+    "origin": "Norman (Galway)",
+    "original_motto": "Semper Fidelis",
+    "motto_language": "Latin",
+    "english_translation": "Always Faithful",
+    "dynasty": "Hiberno-Norman",
+    "founding_era": "13th century (Norman settlement period)",
+    "chiefs_seat": "Various castles in Galway City and County",
+    "surname_irish": "de Loingsigh",
+    "principal_territory": "Galway City and surrounding areas",
+    "notable_figures": [
+      "Various mayors and merchants of Galway City",
+      "Members of the 14 Tribes of Galway"
+    ]
+  },
+  {
+    "clan_name": "O'Connell",
+    "origin": "Kerry/Limerick",
+    "original_motto": "Ó Dhia gach Cabhair",
+    "motto_language": "Irish Gaelic",
+    "english_translation": "From God comes every help",
+    "dynasty": "Eóganachta (Kerry branch)",
+    "founding_era": "10th-11th century (ancient Kerry sept)",
+    "chiefs_seat": "Derrynane House, County Kerry",
+    "surname_irish": "Ó Connell",
+    "principal_territory": "Kerry/Limerick",
+    "notable_figures": [
+      "Daniel O'Connell (1775-1847) - The Liberator, achieved Catholic Emancipation",
+      "Maurice O'Connell (18th century) - Count O'Connell, served in French army",
+      "Various O'Connell chiefs of Kerry"
+    ]
+  },
+  {
+    "clan_name": "MacDermott",
+    "origin": "Connacht (Roscommon/Sligo)",
+    "original_motto": "Honor Probataque Virtus",
+    "motto_language": "Latin",
+    "english_translation": "Honor and proven virtue",
+    "dynasty": "Síol Muireadaigh (Uí Briúin)",
+    "founding_era": "10th century (from Maelruanaidh Mor mac Tadg, fl. 956)",
+    "chiefs_seat": "Coolavin, County Sligo (current), historically Kings of Moylurg castles in Roscommon",
+    "surname_irish": "Mac Dermott",
+    "principal_territory": "Moylurg (North Roscommon, South Sligo)",
+    "notable_figures": [
+      "Maelruanaidh Mor mac Tadg (fl. 956) - Founder of Moylurg dynasty, brother to Conchobar mac Tadg",
+      "Dermot mac Tadhg Mor (1124–1159) - First to take MacDermot surname, progenitor",
+      "Charles MacDermot (1707–1758) - First styled Prince of Coolavin",
+      "Niall MacDermot (current) - The MacDermot, Prince of Coolavin, current Chief of Name"
+    ]
+  },
+  {
+    "clan_name": "Kavanagh",
+    "origin": "Leinster (Wexford/Carlow)",
+    "original_motto": "Pro Patria",
+    "motto_language": "Latin",
+    "english_translation": "For Country",
+    "dynasty": "MacMurrough dynasty (Uí Cheinnselaig)",
+    "founding_era": "12th century (from Domhnall Caomhánach, son of Diarmaid Mac Murchadha)",
+    "chiefs_seat": "Borris House, County Carlow (current), various castles in Carlow/Wexford historically",
+    "surname_irish": "Ó Kavanagh",
+    "principal_territory": "Leinster (Wexford/Carlow)",
+    "notable_figures": [
+      "Domhnall Caomhánach (12th century) - First to adopt Kavanagh name, son of Dermot MacMurrough",
+      "Art MacMurrough Kavanagh (d.1418) - King of Leinster, ancestor of most modern Kavanaugh families", 
+      "Donal MacMurrough Kavanagh 'Spáinneach' (d.1632) - Allied with Hugh O'Neill, lived in Spain",
+      "Arthur MacMurrough Kavanagh (1831-1889) - Born without limbs, became accomplished horseman, writer, politician"
+    ]
+  },
+  {
+    "clan_name": "MacLeod",
+    "origin": "Scottish settlement in Ireland (Ulster connections)",
+    "original_motto": "Hold Fast",
+    "motto_language": "English",
+    "english_translation": "Hold Fast",
+    "dynasty": "Scottish Hebridean (Clan MacLeod of Lewis/Harris and Skye)",
+    "founding_era": "13th century (Scottish settlement, some Irish branches via gallowglass service)",
+    "chiefs_seat": "Various in Scottish Hebrides, some Ulster connections through military service",
+    "surname_irish": "Mac Leod",
+    "principal_territory": "Scottish settlement in Ireland (Ulster connections)",
+    "notable_figures": [
+      "Various MacLeod gallowglass commanders in Ireland",
+      "MacLeod chiefs who served Irish lords as mercenaries"
+    ]
+  },
+  {
+    "clan_name": "O'Doherty",
+    "origin": "Donegal (Ulster)",
+    "original_motto": "Ár nDúchas",
+    "motto_language": "Irish Gaelic",
+    "english_translation": "Our Heritage",
+    "dynasty": "Cenél Conaill (Northern Uí Néill)",
+    "founding_era": "9th century (from Donagh Dochartach), established in Inishowen 14th century",
+    "chiefs_seat": "Carrickabraghy Castle, Burt Castle, various castles in Inishowen",
+    "surname_irish": "Ó Doherty",
+    "principal_territory": "Donegal (Ulster)",
+    "notable_figures": [
+      "Conor-an-Einigh O Dochartaigh (1359–1413) - First to settle in Inishowen at Castleross",
+      "Seán Mor O'Doherty (c.1505–1582) - Lords of Inishowen, made agreement with Henry VIII 1541",
+      "Sir Cahir O'Doherty (1587–1608) - Last Lord of Inishowen, led O'Doherty Rebellion, killed at Kilmacrennan",
+      "Joseph O'Doherty (1891–1979) - Teacher, barrister, revolutionary, member of First Dáil"
+    ]
+  },
+  {
+    "clan_name": "McGrath",
+    "origin": "Clare/Tipperary",
+    "original_motto": "Vincit Veritas",
+    "motto_language": "Latin",
+    "english_translation": "Truth Conquers",
+    "dynasty": "Dál gCais (Thomond branch), Various (Ulster and Waterford branches)",
+    "founding_era": "12th-13th century (Ulster), descended from McGraths of Thomond",
+    "chiefs_seat": "Termon Castle (Castle McGrath), County Donegal; Sleady Castle, County Waterford",
+    "surname_irish": "Mac rath",
+    "principal_territory": "Clare/Tipperary",
+    "notable_figures": [
+      "Archbishop Miler McGrath (1523–1622) - Bishop of Down and Connor, then Archbishop of Cashel, held both Catholic and Protestant sees",
+      "Philip McCragh of Sliabh Gua (early 1600s) - Built Sleady Castle 1628, head of Waterford McGraths",
+      "Giolla Adhamhnain Mac Craith (13th century) - Early Chief and Corab of Termonmagrath",
+      "Brian McGrath (late 17th century) - Son of Turlough, outlawed for Jacobite activities"
+    ]
+  },
+  {
+    "clan_name": "MacMurrough",
+    "origin": "Leinster (Wexford)",
+    "original_motto": "Regnum Deus Solus",
+    "motto_language": "Latin",
+    "english_translation": "Royalty from God Alone",
+    "dynasty": "Uí Cheinnselaig (Kings of Leinster)",
+    "founding_era": "5th century (ancient Leinster kings), prominent 12th century with Diarmait Mac Murchadha",
+    "chiefs_seat": "Ferns Castle, County Wexford (historical seat of Kings of Leinster)",
+    "surname_irish": "Mac Murrough",
+    "principal_territory": "Leinster (Wexford)",
+    "notable_figures": [
+      "Diarmait Mac Murchadha (1110–1171) - King of Leinster who invited Normans to Ireland",
+      "Art MacMurrough (d.1418) - Last King of Leinster, resisted English rule",
+      "Domnall Mac Murchadha (14th century) - Maintained Leinster independence for decades"
+    ]
+  },
+  {
+    "clan_name": "O'Reilly",
+    "origin": "Cavan (Ulster)",
+    "original_motto": "Fortitudine et Prudentia",
+    "motto_language": "Latin",
+    "english_translation": "With fortitude and prudence",
+    "dynasty": "Uí Briúin Bréifne",
+    "founding_era": "10th century (from Ragheallach O'Reilly, killed at Clontarf 1014)",
+    "chiefs_seat": "Various castles in Cavan",
+    "surname_irish": "Ó Reilly",
+    "principal_territory": "East Breifne (modern Cavan)",
+    "notable_figures": [
+      "Ragheallach O'Reilly (d.1014) - Eponymous ancestor, killed at Battle of Clontarf",
+      "Cathal O'Reilly (c.1195–1256) - King of East Breifne, developed dynasty into great power",
+      "Giolla Iosa Rua O'Reilly (1293-1330) - Secured O'Reilly power, granted land for Cavan abbey",
+      "Hugh O'Reilly (1646) - Heroic defender of Finea bridge against Cromwellian army with 100 men against 1,000"
+    ]
+  },
+  {
+    "clan_name": "O'Kelly",
+    "origin": "Galway (Ui Maine)",
+    "original_motto": "Turris Fortis Mihi Deus",
+    "motto_language": "Latin",
+    "english_translation": "God is my strong tower",
+    "dynasty": "Uí Fiachrach (specifically Uí Maine)",
+    "founding_era": "9th century (from Cellach mac Fíonachta, first surname Tadhg Mór Ó Ceallaigh killed at Clontarf)",
+    "chiefs_seat": "Gallagh Castle, County Galway; various castles in Ui Maine territory",
+    "surname_irish": "Ó Kelly",
+    "principal_territory": "Ui Maine territory, Galway",
+    "notable_figures": [
+      "Tadhg Mór Ó Ceallaigh (d.1014) - First to bear O'Kelly surname, killed fighting for Brian Boru at Clontarf",
+      "Cellach mac Fíonachta (9th century) - Ancestor from whom O'Kelly sept descended",
+      "William O'Kelly (14th century) - Chief of Hy Many, commissioned Book of Hy Many",
+      "Robert Walter Joseph Charles O'Kelly (current) - Current head of O'Kelly of Gallagh and Tycooly"
+    ]
+  },
+  {
+    "clan_name": "Mac Cárthaigh Riabhach",
+    "origin": "Cork (Carbery)",
+    "original_motto": "Forti et Fideli",
+    "motto_language": "Latin",
+    "english_translation": "For the brave and faithful",
+    "dynasty": "Eóganachta (MacCarthy Reagh branch)",
+    "founding_era": "13th-14th century (branch of MacCarthy established in West Cork)",
+    "chiefs_seat": "Kilbrittain Castle, County Cork",
+    "surname_irish": "Mac  Cárthaigh Riabhach",
+    "principal_territory": "Cork (Carbery)",
+    "notable_figures": [
+      "Various MacCarthy Reagh princes of Carbery",
+      "Donal MacCarthy Reagh (16th century) - Prince of Carbery"
+    ]
+  },
+  {
+    "clan_name": "O'Flaherty",
+    "origin": "Galway (Connacht)",
+    "original_motto": "Fortuna Audaces Sequitur",
+    "motto_language": "Latin",
+    "english_translation": "Fortune follows the brave",
+    "dynasty": "Uí Fiachrach (West Connacht)",
+    "founding_era": "10th century (ancient Connacht sept)",
+    "chiefs_seat": "Aughnanure Castle, County Galway",
+    "surname_irish": "Ó Flaherty",
+    "principal_territory": "Galway (Connacht)",
+    "notable_figures": [
+      "Various O'Flaherty chiefs of Iar Connacht (West Connacht)",
+      "Donal an Chogaidh O'Flaherty (16th century) - 'Donal of the Wars'"
+    ]
+  },
+  {
+    "clan_name": "MacSweeney",
+    "origin": "Donegal/Cork",
+    "original_motto": "In Hoc Signo Vinces",
+    "motto_language": "Latin",
+    "english_translation": "In this sign you will conquer",
+    "dynasty": "Scottish gallowglass family (originally Clan Suibhne)",
+    "founding_era": "13th-14th century (arrived as gallowglass mercenaries)",
+    "chiefs_seat": "Rathmuellen area, Donegal; also castles in Cork (different branches)",
+    "surname_irish": "Mac Sweeney",
+    "principal_territory": "Donegal/Cork",
+    "notable_figures": [
+      "Various MacSweeney gallowglass commanders",
+      "MacSweeney Na Doe, MacSweeney Fanad, MacSweeney Banagh - three main branches in Donegal"
+    ]
+  },
+  {
+    "clan_name": "O'Rourke",
+    "origin": "Leitrim (Connacht)",
+    "original_motto": "Buaidh nó Bás",
+    "motto_language": "Irish Gaelic",
+    "english_translation": "Victory or Death",
+    "dynasty": "Uí Briúin Bréifne",
+    "founding_era": "10th century",
+    "chiefs_seat": "Dromahair Castle, County Leitrim",
+    "surname_irish": "Ó Rourke",
+    "principal_territory": "West Breifne (modern Leitrim, parts of Roscommon)",
+    "notable_figures": [
+      "Tiernan O'Rourke (d.1172) - King of Breifne, killed by Normans",
+      "Brian na Murtha O'Rourke (16th century) - Last independent prince of Breifne"
+    ]
+  },
+  {
+    "clan_name": "MacMahon",
+    "origin": "Monaghan/Clare",
+    "original_motto": "Sic Nos Sic Sacra Tuemur",
+    "motto_language": "Latin",
+    "english_translation": "Thus we defend ourselves and our sacred things",
+    "dynasty": "Airgíalla (Monaghan branch), Dál gCais (Clare branch)",
+    "founding_era": "Medieval period (two separate septs)",
+    "chiefs_seat": "Castles in Monaghan (Ulster branch), Clare (Munster branch)",
+    "surname_irish": "Mac Mahon",
+    "principal_territory": "Monaghan/Clare",
+    "notable_figures": [
+      "Various MacMahon chiefs of Oriel (Monaghan)",
+      "Various MacMahon chiefs of Clonderalaw (Clare)"
+    ]
+  },
+  {
+    "clan_name": "O'Kennedy",
+    "origin": "Tipperary (Ormond)",
+    "original_motto": "Avise La Fin",
+    "motto_language": "Norman French",
+    "english_translation": "Consider the End",
+    "dynasty": "Dál gCais (descended from Cinnéide, father of Brian Boru)",
+    "founding_era": "10th-11th century (from Donncuan, son of Cinnéide mac Lorcáin)",
+    "chiefs_seat": "Various castles in Ormond - Nenagh, Dromineer, others in North Tipperary",
+    "surname_irish": "Ó Kennedy",
+    "principal_territory": "Tipperary (Ormond)",
+    "notable_figures": [
+      "Cinnéide mac Lorcáin (10th century) - Father of Brian Boru, ancestor of Kennedy name",
+      "Mahon Ó Cinnéide (11th century) - Son of Donncuan, first to use Ó Cinnéide surname",
+      "Brian O'Kennedy (d.1370) - Lord of Ormond, killed by English forces",
+      "Donald O'Kennedy (1231–1252) - Bishop of Killaloe, maintained influence in Thomond"
+    ]
+  },
+  {
+    "clan_name": "Maguire",
+    "origin": "Fermanagh (Ulster)",
+    "original_motto": "Nasc Do Righ",
+    "motto_language": "Irish Gaelic",
+    "english_translation": "Not so to a King",
+    "dynasty": "Oirghialla (descended from Colla da Chrich)",
+    "founding_era": "13th century (first chief Donn Carragh Maguire d.1302)",
+    "chiefs_seat": "Enniskillen Castle, various island castles in Lough Erne",
+    "surname_irish": "Ó Maguire",
+    "principal_territory": "Fermanagh (Ulster)",
+    "notable_figures": [
+      "Donn Carragh Maguire (d.1302) - First Maguire to become Lord of Fermanagh",
+      "Hugh Maguire (before 1570–1600) - Lord of Fermanagh, first chief to rebel in Nine Years' War",
+      "Cúconnacht Maguire (1589) - Last independent Lord, died in Flight of the Earls 1608",
+      "Philip 'of the Battle Axe' Maguire (1363–1395) - One of most influential Maguire kings"
+    ]
+  },
+  {
+    "clan_name": "O'Donoghue",
+    "origin": "Kerry/Cork",
+    "original_motto": "Vincere Aut Mori",
+    "motto_language": "Latin",
+    "english_translation": "Conquer or Die",
+    "dynasty": "Eóganachta (Kerry branch)",
+    "founding_era": "Medieval period (10th-11th century)",
+    "chiefs_seat": "Ross Castle, Killarney; Castles around Lakes of Killarney",
+    "surname_irish": "Ó Donoghue",
+    "principal_territory": "Kerry/Cork",
+    "notable_figures": [
+      "Various O'Donoghue chiefs of Killarney region",
+      "Daniel O'Donoghue (1833-1889) - 'The O'Donoghue of the Glens', MP for Kerry"
+    ]
+  },
+  {
+    "clan_name": "MacNamara",
+    "origin": "Clare (Thomond)",
+    "original_motto": "Nec Timeo Nec Sperno",
+    "motto_language": "Latin",
+    "english_translation": "Neither do I fear nor despise",
+    "dynasty": "Dál gCais (Clare branch)",
+    "founding_era": "Medieval period (11th-12th century)",
+    "chiefs_seat": "Knappogue Castle, County Clare",
+    "surname_irish": "Mac Namara",
+    "principal_territory": "Clare (Thomond)",
+    "notable_figures": [
+      "Various MacNamara chiefs of east Clare",
+      "John MacNamara (16th century) - Chief of Clan Cullein"
+    ]
+  },
+  {
+    "clan_name": "O'Callaghan",
+    "origin": "Cork (Munster)",
+    "original_motto": "Clarior Hinc Honos",
+    "motto_language": "Latin",
+    "english_translation": "Brighter hence the honor",
+    "dynasty": "Eóganachta (Cork branch)",
+    "founding_era": "Medieval period (10th-11th century)",
+    "chiefs_seat": "Clonmeen Castle, County Cork",
+    "surname_irish": "Ó Callaghan",
+    "principal_territory": "Cork (Munster)",
+    "notable_figures": [
+      "Various O'Callaghan chiefs of Cork",
+      "Donough O'Callaghan (17th century) - Jacobite leader"
+    ]
+  },
+  {
+    "clan_name": "MacGillycuddy",
+    "origin": "Kerry",
+    "original_motto": "Nunquam Non Paratus",
+    "motto_language": "Latin",
+    "english_translation": "Never unprepared",
+    "dynasty": "Eóganachta (Kerry branch)",
+    "founding_era": "Medieval period (11th-12th century)",
+    "chiefs_seat": "Castle on MacGillycuddy's Reeks, Kerry",
+    "surname_irish": "Mac Gillycuddy",
+    "principal_territory": "Kerry",
+    "notable_figures": [
+      "Various MacGillycuddy chiefs of Kerry mountains",
+      "The MacGillycuddy of the Reeks (hereditary title)"
+    ]
+  },
+  {
+    "clan_name": "O'Mahony",
+    "origin": "Cork",
+    "original_motto": "Patria Pro Morte",
+    "motto_language": "Latin",
+    "english_translation": "Country before Death",
+    "dynasty": "Eóganachta (Cork branch)",
+    "founding_era": "Medieval period (10th-11th century)",
+    "chiefs_seat": "Castles in southwest Cork",
+    "surname_irish": "Ó Mahony",
+    "principal_territory": "Cork",
+    "notable_figures": [
+      "Various O'Mahony chiefs of Cork",
+      "Conor O'Mahony (17th century) - Jacobite commander"
+    ]
+  },
+  {
+    "clan_name": "Butler",
+    "origin": "Norman (Kilkenny/Tipperary)",
+    "original_motto": "Comme Je Trouve",
+    "motto_language": "Norman French",
+    "english_translation": "As I find",
+    "dynasty": "Hiberno-Norman (de Boteler)",
+    "founding_era": "12th-13th century (Norman period)",
+    "chiefs_seat": "Kilkenny Castle; Cahir Castle, Tipperary",
+    "surname_irish": "de Buitléir",
+    "principal_territory": "Norman (Kilkenny/Tipperary)",
+    "notable_figures": [
+      "Theobald Butler, 1st Earl of Ormond (1205-1285) - Chief Butler of Ireland",
+      "James Butler, 1st Duke of Ormond (1610-1688) - Royalist commander",
+      "Various Earls and Dukes of Ormond"
+    ]
+  },
+  {
+    "clan_name": "Power",
+    "origin": "Norman (Waterford)",
+    "original_motto": "Pour y Parvenir",
+    "motto_language": "Norman French",
+    "english_translation": "To achieve it",
+    "dynasty": "Hiberno-Norman (le Poer)",
+    "founding_era": "12th-13th century (Norman period)",
+    "chiefs_seat": "Kilmeaden Castle, Waterford",
+    "surname_irish": "de Paor",
+    "principal_territory": "Norman (Waterford)",
+    "notable_figures": [
+      "Various Powers of Waterford",
+      "Richard Power, Earl of Tyrone (17th century)"
+    ]
+  },
+  {
+    "clan_name": "Barry",
+    "origin": "Norman (Cork)",
+    "original_motto": "Boutez en Avant",
+    "motto_language": "Norman French",
+    "english_translation": "Push Forward",
+    "dynasty": "Hiberno-Norman (de Barri)",
+    "founding_era": "12th-13th century (Norman period)",
+    "chiefs_seat": "Buttevant Castle, Cork",
+    "surname_irish": "de Barra",
+    "principal_territory": "Norman (Cork)",
+    "notable_figures": [
+      "Gerald de Barri (Giraldus Cambrensis) - 12th century chronicler",
+      "Various Barrys of Cork"
+    ]
+  },
+  {
+    "clan_name": "Roche",
+    "origin": "Norman/Welsh (Cork)",
+    "original_motto": "Mon Dieu et Mon Roy",
+    "motto_language": "Norman French",
+    "english_translation": "My God and My King",
+    "dynasty": "Hiberno-Norman (de Roiste)",
+    "founding_era": "12th-13th century (Norman period)",
+    "chiefs_seat": "Castletownroche, Cork",
+    "surname_irish": "de Róiste",
+    "principal_territory": "Norman/Welsh (Cork)",
+    "notable_figures": [
+      "Various Roches of Cork",
+      "David Roche, 1st Viscount Fermoy"
+    ]
+  },
+  {
+    "clan_name": "O'Driscoll",
+    "origin": "Cork",
+    "original_motto": "Vince Malum Bono",
+    "motto_language": "Latin",
+    "english_translation": "Overcome evil with good",
+    "dynasty": "Corcu Loígde (West Cork)",
+    "founding_era": "Medieval period (10th-11th century)",
+    "chiefs_seat": "Baltimore Castle, Cork",
+    "surname_irish": "Ó Driscoll",
+    "principal_territory": "Cork",
+    "notable_figures": [
+      "Various O'Driscoll chiefs of Baltimore",
+      "Fineen O'Driscoll (16th century) - Lord of Baltimore"
+    ]
+  },
+  {
+    "clan_name": "MacGrath",
+    "origin": "Donegal/Fermanagh",
+    "original_motto": "Virtus et Honor",
+    "motto_language": "Latin",
+    "english_translation": "Virtue and Honor",
+    "dynasty": "Dál gCais (Clare branch), Various (Donegal branch)",
+    "founding_era": "12th century",
+    "chiefs_seat": "Castle McGrath (Termon Castle), Donegal; Lismore Castle, Waterford",
+    "surname_irish": "Mac Grath",
+    "principal_territory": "Donegal (Termon lands), Waterford (Dungarvan area)",
+    "notable_figures": [
+      "Various McGrath coarbs of Termonmagrath",
+      "Miler McGrath (1523-1622) - Archbishop (already listed in main McGrath entry)"
+    ]
+  },
+  {
+    "clan_name": "O'Shea",
+    "origin": "Kerry/Cork",
+    "original_motto": "Fortis Cadere Cedere Non Potest",
+    "motto_language": "Latin",
+    "english_translation": "The brave may fall but never yield",
+    "dynasty": "Eóganachta (Kerry/Cork branch)",
+    "founding_era": "Medieval period (10th-11th century)",
+    "chiefs_seat": "Castles in Kerry/Cork region",
+    "surname_irish": "Ó Shea",
+    "principal_territory": "Kerry/Cork",
+    "notable_figures": [
+      "Various O'Shea chiefs of Kerry",
+      "William O'Shea (19th century) - MP, husband of Kitty O'Shea"
+    ]
+  },
+  {
+    "clan_name": "MacCartan",
+    "origin": "Down (Ulster)",
+    "original_motto": "Fide et Fortitudine",
+    "motto_language": "Latin",
+    "english_translation": "By faith and fortitude",
+    "dynasty": "Uíbh Eachach Arda",
+    "founding_era": "Medieval period (12th-13th centuries)",
+    "chiefs_seat": "Castles in County Down",
+    "surname_irish": "Mac Cartan",
+    "principal_territory": "Down (Ulster)",
+    "notable_figures": [
+      "Various MacCartan chiefs of Down",
+      "Ruairi MacCartan (14th century) - Chief of Kinelarty"
+    ]
+  },
+  {
+    "clan_name": "O'Dwyer",
+    "origin": "Tipperary",
+    "original_motto": "Vincit Amor Patriae",
+    "motto_language": "Latin",
+    "english_translation": "Love of country conquers",
+    "dynasty": "Dál gCais (Tipperary branch)",
+    "founding_era": "Medieval period (11th-12th century)",
+    "chiefs_seat": "Kilnamanagh Castle, Tipperary",
+    "surname_irish": "Ó Dwyer",
+    "principal_territory": "Tipperary",
+    "notable_figures": [
+      "Various O'Dwyer chiefs of Tipperary",
+      "Michael Dwyer (1772-1825) - Leader in 1798 Rebellion"
+    ]
+  },
+  {
+    "clan_name": "MacBrien",
+    "origin": "Munster",
+    "original_motto": "Lamh Laidir an Uachtar",
+    "motto_language": "Irish Gaelic",
+    "english_translation": "The strong hand above",
+    "dynasty": "Dál gCais (branch of O'Brien)",
+    "founding_era": "Medieval period (11th-12th centuries)",
+    "chiefs_seat": "Castles in Munster territories",
+    "surname_irish": "Mac Brien",
+    "principal_territory": "Munster",
+    "notable_figures": [
+      "Various MacBrien chiefs descended from O'Brien kings",
+      "Turlough MacBrien (medieval period) - Chief of branch sept"
+    ]
+  },
+  {
+    "clan_name": "O'Donovan",
+    "origin": "Cork",
+    "original_motto": "Tierna na Saer",
+    "motto_language": "Irish Gaelic",
+    "english_translation": "Lords of the Free",
+    "dynasty": "Eóganachta (Cork branch)",
+    "founding_era": "Medieval period (10th-11th century)",
+    "chiefs_seat": "Bawnlahan Castle, Cork",
+    "surname_irish": "Ó Donovan",
+    "principal_territory": "Cork",
+    "notable_figures": [
+      "Various O'Donovan chiefs of Cork",
+      "John O'Donovan (1809-1861) - Scholar and translator"
+    ]
+  },
+  {
+    "clan_name": "MacLoughlin",
+    "origin": "Donegal/Derry",
+    "original_motto": "In Hoc Signo Spes",
+    "motto_language": "Latin",
+    "english_translation": "In this sign there is hope",
+    "dynasty": "Cenél nEógain",
+    "founding_era": "Medieval period (11th-12th century)",
+    "chiefs_seat": "Castles in Donegal/Derry",
+    "surname_irish": "Mac Loughlin",
+    "principal_territory": "Donegal/Derry",
+    "notable_figures": [
+      "Various MacLoughlin chiefs of northwest Ulster",
+      "Muirchertach Mac Lochlainn (d.1166) - High King of Ireland"
+    ]
+  },
+  {
+    "clan_name": "O'Halloran",
+    "origin": "Galway/Clare",
+    "original_motto": "Fortis et Hospitalis",
+    "motto_language": "Latin",
+    "english_translation": "Strong and Hospitable",
+    "dynasty": "Dál gCais (Clare branch)",
+    "founding_era": "Medieval period (11th-12th century)",
+    "chiefs_seat": "Castles in Galway/Clare region",
+    "surname_irish": "Ó Halloran",
+    "principal_territory": "Galway/Clare",
+    "notable_figures": [
+      "Various O'Halloran chiefs",
+      "Sylvester O'Halloran (1728-1807) - Surgeon and historian"
+    ]
+  },
+  {
+    "clan_name": "Gallagher",
+    "origin": "Donegal (Ulster)",
+    "original_motto": "Ó Gallchobhair",
+    "motto_language": "Irish Gaelic",
+    "english_translation": "Foreign Helper",
+    "dynasty": "Cenél Conaill",
+    "founding_era": "Medieval period (12th-13th centuries)",
+    "chiefs_seat": "Castles in Donegal",
+    "surname_irish": "Ó Gallagher",
+    "principal_territory": "Donegal (Ulster)",
+    "notable_figures": [
+      "Various Gallagher chiefs of Donegal",
+      "Redmond O'Gallagher (1543-1601) - Bishop of Derry"
+    ]
+  },
+  {
+    "clan_name": "O'Leary",
+    "origin": "Cork (Munster)",
+    "original_motto": "Laidir isé Lear Righ",
+    "motto_language": "Irish Gaelic",
+    "english_translation": "Strong is the King of the sea",
+    "dynasty": "Corcu Loígde (Eóganachta branch)",
+    "founding_era": "Medieval period, ancient origins from Lugaid Mac Con, High King of Ireland",
+    "chiefs_seat": "Carrignacurra Castle, Inchigeelagh, County Cork",
+    "surname_irish": "Ó Leary",
+    "principal_territory": "Cork (Munster)",
+    "notable_figures": [
+      "Lugaid Mac Con - Ancient High King of Ireland, legendary ancestor",
+      "Art Ó Laoghaire (d.1773) - Officer in Austro-Hungarian army, killed under Penal Laws, subject of famous keen",
+      "Auliffe O'Leary (16th century) - Chief who became rebel in Nine Years' War with O'Neill",
+      "Rev. Arthur O'Leary (18th century) - Celebrated wit, friend of Grattan and Curran"
+    ]
+  },
+  {
+    "clan_name": "Flanagan",
+    "origin": "Roscommon (Connacht)",
+    "original_motto": "Certavi et Vici",
+    "motto_language": "Latin",
+    "english_translation": "I have fought and conquered",
+    "dynasty": "Uí Briúin",
+    "founding_era": "Medieval period (11th-12th centuries)",
+    "chiefs_seat": "Castles in Roscommon",
+    "surname_irish": "Ó Flanagan",
+    "principal_territory": "Roscommon (Connacht)",
+    "notable_figures": [
+      "Various Flanagan chiefs of Roscommon",
+      "Roderick O'Flanagan (1828-1896) - Historian"
+    ]
+  },
+  {
+    "clan_name": "McCann",
+    "origin": "Armagh (Ulster)",
+    "original_motto": "Felis Demulcta Mitis",
+    "motto_language": "Latin",
+    "english_translation": "The stroked cat is meek",
+    "dynasty": "Airgialla",
+    "founding_era": "Medieval period (12th-13th centuries)",
+    "chiefs_seat": "Castles in Armagh",
+    "surname_irish": "Mac ann",
+    "principal_territory": "Armagh (Ulster)",
+    "notable_figures": [
+      "Various McCann chiefs of Armagh",
+      "Hugh McCann (medieval period) - Chief of clan"
+    ]
+  },
+  {
+    "clan_name": "Keane",
+    "origin": "Waterford/Clare/Galway",
+    "original_motto": "Ó Cathain",
+    "motto_language": "Irish Gaelic",
+    "english_translation": "Descendant of the warrior",
+    "dynasty": "Various regional dynasties",
+    "founding_era": "Medieval period (multiple origins)",
+    "chiefs_seat": "Various castles in different regions",
+    "surname_irish": "Ó Keane",
+    "principal_territory": "Waterford/Clare/Galway",
+    "notable_figures": [
+      "Various Keane/Kane chiefs in different regions",
+      "Edmund Keane (1787-1833) - Famous actor"
+    ]
+  },
+  {
+    "clan_name": "O'Keeffe",
+    "origin": "Cork (Fermoy/Duhallow)",
+    "original_motto": "Forti Nihil Difficile",
+    "motto_language": "Latin",
+    "english_translation": "Nothing is difficult for the brave",
+    "dynasty": "Eóganachta (Cork branch)",
+    "founding_era": "Medieval period (11th-12th century)",
+    "chiefs_seat": "Castles in Cork region",
+    "surname_irish": "Ó Keeffe",
+    "principal_territory": "Cork (Fermoy/Duhallow)",
+    "notable_figures": [
+      "Various O'Keeffe chiefs of Cork",
+      "Art O'Keeffe (16th century) - Chief of Pobble O'Keeffe"
+    ]
+  },
+  {
+    "clan_name": "Sheridan",
+    "origin": "Longford/Cavan",
+    "original_motto": "Serva Jugum",
+    "motto_language": "Latin",
+    "english_translation": "Preserve the yoke",
+    "dynasty": "Uí Briúin Bréifne",
+    "founding_era": "Medieval period (12th-13th century)",
+    "chiefs_seat": "Castles in Longford/Cavan",
+    "surname_irish": "Ó Sheridan",
+    "principal_territory": "Longford/Cavan",
+    "notable_figures": [
+      "Various Sheridan chiefs",
+      "Richard Brinsley Sheridan (1751-1816) - Playwright and politician"
+    ]
+  },
+  {
+    "clan_name": "McManus",
+    "origin": "Fermanagh/Roscommon",
+    "original_motto": "Virtus et Honor",
+    "motto_language": "Latin",
+    "english_translation": "Virtue and Honor",
+    "dynasty": "Various regional dynasties",
+    "founding_era": "Medieval period (12th-13th century)",
+    "chiefs_seat": "Castles in Fermanagh/Roscommon",
+    "surname_irish": "Mac anus",
+    "principal_territory": "Fermanagh/Roscommon",
+    "notable_figures": [
+      "Various McManus chiefs",
+      "Terence Bellew MacManus (1823-1861) - Young Irelander"
+    ]
+  },
+  {
+    "clan_name": "Costello",
+    "origin": "Mayo (Norman-Irish)",
+    "original_motto": "Deus Providebit",
+    "motto_language": "Latin",
+    "english_translation": "God will provide",
+    "dynasty": "Hiberno-Norman (de Angulo)",
+    "founding_era": "12th-13th century (Norman period)",
+    "chiefs_seat": "Castles in Mayo",
+    "surname_irish": "Ó Costello",
+    "principal_territory": "Mayo (Norman-Irish)",
+    "notable_figures": [
+      "Various Costello chiefs of Mayo",
+      "William Costello (medieval) - First to adopt Irish surname"
+    ]
+  },
+  {
+    "clan_name": "Quinlan",
+    "origin": "Tipperary/Kerry",
+    "original_motto": "True to the End",
+    "motto_language": "English",
+    "english_translation": "True to the End",
+    "dynasty": "Dál gCais (various branches)",
+    "founding_era": "Medieval period (11th-12th century)",
+    "chiefs_seat": "Castles in Tipperary/Kerry",
+    "surname_irish": "Ó Quinlan",
+    "principal_territory": "Tipperary/Kerry",
+    "notable_figures": [
+      "Various Quinlan chiefs",
+      "Maurice Quinlan (medieval) - Chief of sept"
+    ]
+  },
+  {
+    "clan_name": "Nolan",
+    "origin": "Carlow (Leinster)",
+    "original_motto": "Ceart agus Cóir",
+    "motto_language": "Irish Gaelic",
+    "english_translation": "Justice and Right",
+    "dynasty": "Laigin",
+    "founding_era": "Medieval period (11th-12th centuries)",
+    "chiefs_seat": "Castles in Carlow",
+    "surname_irish": "Ó Nolan",
+    "principal_territory": "Carlow (Leinster)",
+    "notable_figures": [
+      "Various Nolan chiefs of Carlow",
+      "Philip Nolan (1771-1801) - Adventurer in Spanish America"
+    ]
+  },
+  {
+    "clan_name": "Cullen",
+    "origin": "Cork/Wexford",
+    "original_motto": "Fortiter et Recte",
+    "motto_language": "Latin",
+    "english_translation": "Bravely and Rightly",
+    "dynasty": "Various regional dynasties",
+    "founding_era": "Medieval period (11th-12th century)",
+    "chiefs_seat": "Castles in Cork/Wexford",
+    "surname_irish": "Ó Cullen",
+    "principal_territory": "Cork/Wexford",
+    "notable_figures": [
+      "Various Cullen chiefs",
+      "Paul Cullen (1803-1878) - Cardinal Archbishop of Dublin"
+    ]
+  },
+  {
+    "clan_name": "Dempsey",
+    "origin": "Offaly/Laois (Leinster)",
+    "original_motto": "Ar nDúchas",
+    "motto_language": "Irish Gaelic",
+    "english_translation": "Our Heritage",
+    "dynasty": "Laigin",
+    "founding_era": "Medieval period (11th-12th centuries)",
+    "chiefs_seat": "Castles in Offaly/Laois",
+    "surname_irish": "Ó Dempsey",
+    "principal_territory": "Offaly/Laois (Leinster)",
+    "notable_figures": [
+      "Various Dempsey chiefs of Offaly",
+      "Terence Dempsey (medieval) - Chief of Clan Maliere"
+    ]
+  },
+  {
+    "clan_name": "Duffy",
+    "origin": "Monaghan/Donegal",
+    "original_motto": "Virtute et Valore",
+    "motto_language": "Latin",
+    "english_translation": "By virtue and valour",
+    "dynasty": "Airgialla (Monaghan), Cenél Conaill (Donegal)",
+    "founding_era": "Medieval period (12th-13th century)",
+    "chiefs_seat": "Castles in Monaghan/Donegal",
+    "surname_irish": "Ó Duffy",
+    "principal_territory": "Monaghan/Donegal",
+    "notable_figures": [
+      "Various Duffy chiefs",
+      "Sir Charles Gavan Duffy (1816-1903) - Young Ireland leader, Premier of Victoria"
+    ]
+  },
+  {
+    "clan_name": "McKenna",
+    "origin": "Monaghan (Ulster)",
+    "original_motto": "Síocháin le hOnóir",
+    "motto_language": "Irish Gaelic",
+    "english_translation": "Peace with Honour",
+    "dynasty": "Airgialla",
+    "founding_era": "Medieval period (12th-13th centuries)",
+    "chiefs_seat": "Castles in Monaghan",
+    "surname_irish": "Mac enna",
+    "principal_territory": "Monaghan (Ulster)",
+    "notable_figures": [
+      "Various McKenna chiefs of Monaghan",
+      "Lambert McKenna (1870-1956) - Jesuit scholar"
+    ]
+  },
+  {
+    "clan_name": "Hogan",
+    "origin": "Tipperary/Clare",
+    "original_motto": "Desideratum Acti Laboris",
+    "motto_language": "Latin",
+    "english_translation": "The reward of action is labour",
+    "dynasty": "Dál gCais",
+    "founding_era": "Medieval period (11th-12th century)",
+    "chiefs_seat": "Castles in Tipperary/Clare",
+    "surname_irish": "Ó Hogan",
+    "principal_territory": "Tipperary/Clare",
+    "notable_figures": [
+      "Various Hogan chiefs",
+      "Edmund Hogan (1831-1917) - Jesuit scholar"
+    ]
+  },
+  {
+    "clan_name": "Brady",
+    "origin": "Cavan/Monaghan",
+    "original_motto": "Fortuna Audax Juvat",
+    "motto_language": "Latin",
+    "english_translation": "Fortune helps the bold",
+    "dynasty": "Uí Briúin Bréifne",
+    "founding_era": "Medieval period (12th-13th century)",
+    "chiefs_seat": "Castles in Cavan/Monaghan",
+    "surname_irish": "Ó Brady",
+    "principal_territory": "Cavan/Monaghan",
+    "notable_figures": [
+      "Various Brady chiefs",
+      "Nicholas Brady (1659-1726) - Poet and playwright"
+    ]
+  },
+  {
+    "clan_name": "Healy",
+    "origin": "Cork/Sligo",
+    "original_motto": "Veritas Vincit",
+    "motto_language": "Latin",
+    "english_translation": "Truth conquers",
+    "dynasty": "Various regional dynasties",
+    "founding_era": "Medieval period (11th-12th century)",
+    "chiefs_seat": "Castles in Cork/Sligo",
+    "surname_irish": "Ó Healy",
+    "principal_territory": "Cork/Sligo",
+    "notable_figures": [
+      "Various Healy chiefs",
+      "Tim Healy (1855-1931) - First Governor-General of Irish Free State"
+    ]
+  },
+  {
+    "clan_name": "Murray",
+    "origin": "Roscommon/Down",
+    "original_motto": "Imperio",
+    "motto_language": "Latin",
+    "english_translation": "By command",
+    "dynasty": "Various regional dynasties",
+    "founding_era": "Medieval period (12th-13th century)",
+    "chiefs_seat": "Castles in Roscommon/Down",
+    "surname_irish": "Ó Murray",
+    "principal_territory": "Roscommon/Down",
+    "notable_figures": [
+      "Various Murray chiefs",
+      "Daniel Murray (1768-1852) - Archbishop of Dublin"
+    ]
+  },
+  {
+    "clan_name": "Griffin",
+    "origin": "Clare/Kerry",
+    "original_motto": "Virtue Mine Honour",
+    "motto_language": "English",
+    "english_translation": "Virtue Mine Honour",
+    "dynasty": "Dál gCais (Clare), Eóganachta (Kerry)",
+    "founding_era": "Medieval period (11th-12th century)",
+    "chiefs_seat": "Castles in Clare/Kerry",
+    "surname_irish": "Ó Griffin",
+    "principal_territory": "Clare/Kerry",
+    "notable_figures": [
+      "Various Griffin chiefs",
+      "Gerald Griffin (1803-1840) - Novelist and poet"
+    ]
+  },
+  {
+    "clan_name": "Brennan",
+    "origin": "Kilkenny/Westmeath",
+    "original_motto": "Fide et Fortitudine",
+    "motto_language": "Latin",
+    "english_translation": "By faith and fortitude",
+    "dynasty": "Laigin (Kilkenny), Uí Néill (Westmeath)",
+    "founding_era": "Medieval period (11th-12th century)",
+    "chiefs_seat": "Castles in Kilkenny/Westmeath",
+    "surname_irish": "Ó Brennan",
+    "principal_territory": "Kilkenny/Westmeath",
+    "notable_figures": [
+      "Various Brennan chiefs",
+      "Saint Brendan the Navigator (c.484-577) - Legendary voyager"
+    ]
+  },
+  {
+    "clan_name": "Donovan",
+    "origin": "Cork/Limerick",
+    "original_motto": "Tierna na Saor",
+    "motto_language": "Irish Gaelic",
+    "english_translation": "Lords of the Free",
+    "dynasty": "Eóganachta",
+    "founding_era": "Medieval period (10th-11th century)",
+    "chiefs_seat": "Castles in Cork/Limerick",
+    "surname_irish": "Ó Donovan",
+    "principal_territory": "Cork/Limerick",
+    "notable_figures": [
+      "Various Donovan chiefs (same as O'Donovan)",
+      "John O'Donovan (1809-1861) - Scholar and translator"
+    ]
+  },
+  {
+    "clan_name": "Casey",
+    "origin": "Cork/Mayo",
+    "original_motto": "Subditus Fidelis Regis Salus",
+    "motto_language": "Latin",
+    "english_translation": "A faithful subject is the king's safety",
+    "dynasty": "Eóganachta (Cork), Uí Fiachrach (Mayo)",
+    "founding_era": "Medieval period (11th-12th century)",
+    "chiefs_seat": "Castles in Cork/Mayo",
+    "surname_irish": "Ó Casey",
+    "principal_territory": "Cork/Mayo",
+    "notable_figures": [
+      "Various Casey chiefs",
+      "Seán O'Casey (1880-1964) - Playwright"
+    ]
+  },
+  {
+    "clan_name": "Carroll",
+    "origin": "Offaly/Tipperary",
+    "original_motto": "In Fide et in Bello Fortis",
+    "motto_language": "Latin",
+    "english_translation": "Strong in faith and in war",
+    "dynasty": "Laigin (Offaly), Dál gCais (Tipperary)",
+    "founding_era": "Medieval period (11th-12th century)",
+    "chiefs_seat": "Castles in Offaly/Tipperary",
+    "surname_irish": "Ó Carroll",
+    "principal_territory": "Offaly/Tipperary",
+    "notable_figures": [
+      "Various Carroll chiefs",
+      "Charles Carroll of Carrollton (1737-1832) - Signer of Declaration of Independence"
+    ]
+  },
+  {
+    "clan_name": "Fitzgerald",
+    "origin": "Kildare/Limerick (Norman)",
+    "original_motto": "Shanid Abú",
+    "motto_language": "Irish Gaelic",
+    "english_translation": "Shanid Forever",
+    "dynasty": "Cambro-Norman (Geraldines)",
+    "founding_era": "12th-13th century (Norman period)",
+    "chiefs_seat": "Maynooth Castle (Kildare), Adare Manor (Limerick)",
+    "surname_irish": "Mac Gearailt",
+    "principal_territory": "Kildare/Limerick (Norman)",
+    "notable_figures": [
+      "Same as FitzGerald entry - Gerald FitzMaurice, Silken Thomas, etc."
+    ]
+  },
+  {
+    "clan_name": "McDonagh",
+    "origin": "Galway/Sligo",
+    "original_motto": "Per Mare Per Terras",
+    "motto_language": "Latin",
+    "english_translation": "By sea and by land",
+    "dynasty": "Uí Fiachrach",
+    "founding_era": "Medieval period (12th-13th century)",
+    "chiefs_seat": "Castles in Galway/Sligo",
+    "surname_irish": "Mac onagh",
+    "principal_territory": "Galway/Sligo",
+    "notable_figures": [
+      "Various McDonagh chiefs",
+      "Martin McDonagh (modern) - Playwright"
+    ]
+  },
+  {
+    "clan_name": "Moloney",
+    "origin": "Clare/Tipperary",
+    "original_motto": "Luceo non Uro",
+    "motto_language": "Latin",
+    "english_translation": "I shine but do not burn",
+    "dynasty": "Dál gCais",
+    "founding_era": "Medieval period (11th-12th century)",
+    "chiefs_seat": "Castles in Clare/Tipperary",
+    "surname_irish": "Ó Moloney",
+    "principal_territory": "Clare/Tipperary",
+    "notable_figures": [
+      "Various Moloney chiefs",
+      "Paddy Moloney (1938-2021) - Chieftains founder"
+    ]
+  },
+  {
+    "clan_name": "Buckley",
+    "origin": "Cork",
+    "original_motto": "Audentes Fortuna Juvat",
+    "motto_language": "Latin",
+    "english_translation": "Fortune favours the bold",
+    "dynasty": "Eóganachta",
+    "founding_era": "Medieval period (11th-12th century)",
+    "chiefs_seat": "Castles in Cork",
+    "surname_irish": "Ó Buckley",
+    "principal_territory": "Cork",
+    "notable_figures": [
+      "Various Buckley chiefs of Cork",
+      "Daniel Buckley (medieval) - Chief of sept"
+    ]
+  },
+  {
+    "clan_name": "Higgins",
+    "origin": "Sligo/Mayo",
+    "original_motto": "Spes Tutissima Coelis",
+    "motto_language": "Latin",
+    "english_translation": "The safest hope is in heaven",
+    "dynasty": "Uí Fiachrach",
+    "founding_era": "Medieval period (12th-13th century)",
+    "chiefs_seat": "Castles in Sligo/Mayo",
+    "surname_irish": "Ó Higgins",
+    "principal_territory": "Sligo/Mayo",
+    "notable_figures": [
+      "Various Higgins chiefs",
+      "Michael D. Higgins (modern) - President of Ireland"
+    ]
+  },
+  {
+    "clan_name": "Foley",
+    "origin": "Cork/Waterford",
+    "original_motto": "Fidelitas",
+    "motto_language": "Latin",
+    "english_translation": "Faithfulness",
+    "dynasty": "Eóganachta",
+    "founding_era": "Medieval period (11th-12th century)",
+    "chiefs_seat": "Castles in Cork/Waterford",
+    "surname_irish": "Ó Foley",
+    "principal_territory": "Cork/Waterford",
+    "notable_figures": [
+      "Various Foley chiefs",
+      "John Henry Foley (1818-1874) - Sculptor"
+    ]
+  },
+  {
+    "clan_name": "Ward",
+    "origin": "Galway/Donegal",
+    "original_motto": "Pro Rege et Patria",
+    "motto_language": "Latin",
+    "english_translation": "For King and Country",
+    "dynasty": "Various regional dynasties",
+    "founding_era": "Medieval period (12th-13th century)",
+    "chiefs_seat": "Castles in Galway/Donegal",
+    "surname_irish": "Ó Ward",
+    "principal_territory": "Galway/Donegal",
+    "notable_figures": [
+      "Various Ward chiefs",
+      "Peter Ward (medieval) - Chief of sept"
+    ]
+  },
+  {
+    "clan_name": "Kennedy",
+    "origin": "Clare/Tipperary",
+    "original_motto": "Avise La Fin",
+    "motto_language": "Norman French",
+    "english_translation": "Consider the end",
+    "dynasty": "Dál gCais (same as O'Kennedy)",
+    "founding_era": "Medieval period (10th-11th century)",
+    "chiefs_seat": "Castles in Clare/Tipperary",
+    "surname_irish": "Ó Kennedy",
+    "principal_territory": "Clare/Tipperary",
+    "notable_figures": [
+      "Same lineage as O'Kennedy - descended from Brian Boru's father"
+    ]
+  },
+  {
+    "clan_name": "Coleman",
+    "origin": "Cork/Sligo",
+    "original_motto": "Vincere vel Mori",
+    "motto_language": "Latin",
+    "english_translation": "Conquer or die",
+    "dynasty": "Various regional dynasties",
+    "founding_era": "Medieval period (11th-12th century)",
+    "chiefs_seat": "Castles in Cork/Sligo",
+    "surname_irish": "Ó Coleman",
+    "principal_territory": "Cork/Sligo",
+    "notable_figures": [
+      "Various Coleman chiefs",
+      "Saint Colman (various saints of this name)"
+    ]
+  },
+  {
+    "clan_name": "Hayes",
+    "origin": "Cork/Wexford",
+    "original_motto": "Robur et Decus",
+    "motto_language": "Latin",
+    "english_translation": "Strength and honour",
+    "dynasty": "Various regional dynasties",
+    "founding_era": "Medieval period (11th-12th century)",
+    "chiefs_seat": "Castles in Cork/Wexford",
+    "surname_irish": "Ó Hayes",
+    "principal_territory": "Cork/Wexford",
+    "notable_figures": [
+      "Various Hayes chiefs",
+      "Michael Hayes (1889-1976) - First Ceann Comhairle of Dáil"
+    ]
+  },
+  {
+    "clan_name": "Quinn",
+    "origin": "Antrim/Tyrone",
+    "original_motto": "Pro Patria",
+    "motto_language": "Latin",
+    "english_translation": "For Country",
+    "dynasty": "Uí Néill (various branches)",
+    "founding_era": "Medieval period (11th-12th century)",
+    "chiefs_seat": "Castles in Antrim/Tyrone",
+    "surname_irish": "Ó Quinn",
+    "principal_territory": "Antrim/Tyrone",
+    "notable_figures": [
+      "Various Quinn chiefs",
+      "Ruairi Ó Cuinn (medieval) - Chief of Ulster sept"
+    ]
+  },
+  {
+    "clan_name": "Dunne",
+    "origin": "Laois (Leinster)",
+    "original_motto": "Mullach Abu",
+    "motto_language": "Irish Gaelic",
+    "english_translation": "Mullach Forever",
+    "dynasty": "Laigin",
+    "founding_era": "Medieval period (11th-12th centuries)",
+    "chiefs_seat": "Castles in Laois",
+    "surname_irish": "Ó Dunne",
+    "principal_territory": "Laois (Leinster)",
+    "notable_figures": [
+      "Various Dunne chiefs of Laois",
+      "Dermot O'Dunne (medieval) - Chief of Iregan"
+    ]
+  },
+  {
+    "clan_name": "Clancy",
+    "origin": "Clare/Leitrim",
+    "original_motto": "Fideliter",
+    "motto_language": "Latin",
+    "english_translation": "Faithfully",
+    "dynasty": "Dál gCais (Clare), Uí Briúin (Leitrim)",
+    "founding_era": "Medieval period (11th-12th century)",
+    "chiefs_seat": "Castles in Clare/Leitrim",
+    "surname_irish": "Ó Clancy",
+    "principal_territory": "Clare/Leitrim",
+    "notable_figures": [
+      "Various Clancy chiefs",
+      "Willie Clancy (1918-1973) - Traditional musician"
+    ]
+  },
+  {
+    "clan_name": "Corcoran",
+    "origin": "Offaly/Fermanagh",
+    "original_motto": "Fortis et Fidus",
+    "motto_language": "Latin",
+    "english_translation": "Brave and faithful",
+    "dynasty": "Laigin (Offaly), Airgialla (Fermanagh)",
+    "founding_era": "Medieval period (11th-12th century)",
+    "chiefs_seat": "Castles in Offaly/Fermanagh",
+    "surname_irish": "Ó Corcoran",
+    "principal_territory": "Offaly/Fermanagh",
+    "notable_figures": [
+      "Various Corcoran chiefs",
+      "Michael Corcoran (1827-1863) - American Civil War general"
+    ]
+  },
+  {
+    "clan_name": "Malone",
+    "origin": "Clare/Offaly",
+    "original_motto": "Vincit Veritas",
+    "motto_language": "Latin",
+    "english_translation": "Truth conquers",
+    "dynasty": "Dál gCais (Clare), Laigin (Offaly)",
+    "founding_era": "Medieval period (11th-12th century)",
+    "chiefs_seat": "Castles in Clare/Offaly",
+    "surname_irish": "Ó Malone",
+    "principal_territory": "Clare/Offaly",
+    "notable_figures": [
+      "Various Malone chiefs",
+      "Edmund Malone (1741-1812) - Shakespearean scholar"
+    ]
+  },
+  {
+    "clan_name": "Hickey",
+    "origin": "Clare/Tipperary",
+    "original_motto": "Virtus Basis Vitae",
+    "motto_language": "Latin",
+    "english_translation": "Virtue is the foundation of life",
+    "dynasty": "Dál gCais",
+    "founding_era": "Medieval period (11th-12th century)",
+    "chiefs_seat": "Castles in Clare/Tipperary",
+    "surname_irish": "Ó Hickey",
+    "principal_territory": "Clare/Tipperary",
+    "notable_figures": [
+      "Various Hickey chiefs",
+      "Dr. Douglas Hyde (1860-1949) - First President of Ireland (anglicized from similar Gaelic name)"
+    ]
+  },
+  {
+    "clan_name": "Conroy",
+    "origin": "Roscommon/Mayo",
+    "original_motto": "Spes Anchora Vitae",
+    "motto_language": "Latin",
+    "english_translation": "Hope is the anchor of life",
+    "dynasty": "Uí Briúin",
+    "founding_era": "Medieval period (11th-12th century)",
+    "chiefs_seat": "Castles in Roscommon/Mayo",
+    "surname_irish": "Ó Conroy",
+    "principal_territory": "Roscommon/Mayo",
+    "notable_figures": [
+      "Various Conroy chiefs",
+      "John Conroy (1786-1854) - Comptroller to Duchess of Kent"
+    ]
+  },
+  {
+    "clan_name": "Flynn",
+    "origin": "Cork/Roscommon",
+    "original_motto": "Fortuna Audaces Juvat",
+    "motto_language": "Latin",
+    "english_translation": "Fortune helps the bold",
+    "dynasty": "Various regional dynasties",
+    "founding_era": "Medieval period (11th-12th century)",
+    "chiefs_seat": "Castles in Cork/Roscommon",
+    "surname_irish": "Ó Flynn",
+    "principal_territory": "Cork/Roscommon",
+    "notable_figures": [
+      "Various Flynn chiefs",
+      "Errol Flynn (1909-1959) - Actor (descended from Irish Flynns)"
+    ]
+  },
+  {
+    "clan_name": "MacBride",
+    "origin": "Donegal (Scottish-Irish)",
+    "original_motto": "Hold Fast",
+    "motto_language": "English",
+    "english_translation": "Hold Fast",
+    "dynasty": "Scottish gallowglass (Clan MacBride)",
+    "founding_era": "Medieval period (14th-15th century)",
+    "chiefs_seat": "Castles in Donegal",
+    "surname_irish": "Mac Bride",
+    "principal_territory": "Donegal (Scottish-Irish)",
+    "notable_figures": [
+      "Various MacBride gallowglass commanders",
+      "Seán MacBride (1904-1988) - Nobel Peace Prize winner"
+    ]
+  },
+  {
+    "clan_name": "Cassidy",
+    "origin": "Fermanagh (Ulster)",
+    "original_motto": "Fidelitas et Veritas",
+    "motto_language": "Latin",
+    "english_translation": "Fidelity and truth",
+    "dynasty": "Airgialla",
+    "founding_era": "Medieval period (12th-13th centuries)",
+    "chiefs_seat": "Castles in Fermanagh",
+    "surname_irish": "Ó Cassidy",
+    "principal_territory": "Fermanagh (Ulster)",
+    "notable_figures": [
+      "Various Cassidy chiefs and hereditary physicians",
+      "Eva Cassidy (1963-1996) - Singer (American of Irish descent)"
+    ]
+  },
+  {
+    "clan_name": "Finnegan",
+    "origin": "Meath/Westmeath",
+    "original_motto": "Fortiter et Fideliter",
+    "motto_language": "Latin",
+    "english_translation": "Bravely and faithfully",
+    "dynasty": "Uí Néill",
+    "founding_era": "Medieval period (11th-12th century)",
+    "chiefs_seat": "Castles in Meath/Westmeath",
+    "surname_irish": "Ó Finnegan",
+    "principal_territory": "Meath/Westmeath",
+    "notable_figures": [
+      "Various Finnegan chiefs",
+      "James Joyce's 'Finnegans Wake' references Irish naming traditions"
+    ]
+  },
+  {
+    "clan_name": "MacGorman",
+    "origin": "Clare (Thomond)",
+    "original_motto": "Virtus Sola Nobilitas",
+    "motto_language": "Latin",
+    "english_translation": "Virtue alone is nobility",
+    "dynasty": "Dál gCais",
+    "founding_era": "Medieval period (11th-12th century)",
+    "chiefs_seat": "Castles in Clare",
+    "surname_irish": "Mac Gorman",
+    "principal_territory": "Clare (Thomond)",
+    "notable_figures": [
+      "Various MacGorman chiefs",
+      "Hereditary brehons to O'Brien kings"
+    ]
+  },
+  {
+    "clan_name": "Whelan",
+    "origin": "Kilkenny/Wexford",
+    "original_motto": "Fortis et Fidelis",
+    "motto_language": "Latin",
+    "english_translation": "Strong and faithful",
+    "dynasty": "Laigin",
+    "founding_era": "Medieval period (11th-12th century)",
+    "chiefs_seat": "Castles in Kilkenny/Wexford",
+    "surname_irish": "Ó Whelan",
+    "principal_territory": "Kilkenny/Wexford",
+    "notable_figures": [
+      "Various Whelan chiefs",
+      "Kevin Whelan (modern) - Historian"
+    ]
+  },
+  {
+    "clan_name": "Regan",
+    "origin": "Meath/Dublin",
+    "original_motto": "Rex Meus et Deus",
+    "motto_language": "Latin",
+    "english_translation": "My King and my God",
+    "dynasty": "Laigin",
+    "founding_era": "Medieval period (11th-12th century)",
+    "chiefs_seat": "Castles in Meath/Dublin",
+    "surname_irish": "Ó Regan",
+    "principal_territory": "Meath/Dublin",
+    "notable_figures": [
+      "Various Regan chiefs",
+      "Maurice Regan (12th century) - Chronicler of Norman invasion"
+    ]
+  },
+  {
+    "clan_name": "Gleeson",
+    "origin": "Tipperary/Offaly",
+    "original_motto": "Glaine ár gCroí",
+    "motto_language": "Irish Gaelic",
+    "english_translation": "Purity of our hearts",
+    "dynasty": "Dál gCais (Tipperary), Laigin (Offaly)",
+    "founding_era": "Medieval period (11th-12th century)",
+    "chiefs_seat": "Castles in Tipperary/Offaly",
+    "surname_irish": "Ó Gleeson",
+    "principal_territory": "Tipperary/Offaly",
+    "notable_figures": [
+      "Various Gleeson chiefs",
+      "Brendan Gleeson (modern) - Actor"
+    ]
+  },
+  {
+    "clan_name": "Crowley",
+    "origin": "Cork/Roscommon",
+    "original_motto": "Virtus et Industria",
+    "motto_language": "Latin",
+    "english_translation": "Virtue and hard work",
+    "dynasty": "Eóganachta (Cork), Uí Briúin (Roscommon)",
+    "founding_era": "Medieval period (11th-12th century)",
+    "chiefs_seat": "Castles in Cork/Roscommon",
+    "surname_irish": "Ó Crowley",
+    "principal_territory": "Cork/Roscommon",
+    "notable_figures": [
+      "Various Crowley chiefs",
+      "Aleister Crowley (1875-1947) - Occultist (English, but Irish surname origin)"
+    ]
+  },
+  {
+    "clan_name": "O'Toole",
+    "origin": "Wicklow/Kildare (Leinster)",
+    "original_motto": "Virtute et Fidelitate",
+    "motto_language": "Latin",
+    "english_translation": "By virtue and fidelity",
+    "dynasty": "Uí Dúnlainge",
+    "founding_era": "10th century (from Tuathal mac Augaire, d.958)",
+    "chiefs_seat": "Powerscourt Castle, Fertie; Castle Kevin, Glen Imaile",
+    "surname_irish": "Ó Tuathail",
+    "principal_territory": "Glen of Imaile (Wicklow Mountains), originally southern Kildare",
+    "notable_figures": [
+      "St. Laurence O'Toole (1128-1180) - Archbishop of Dublin, patron saint of Dublin",
+      "Tuathal mac Augaire (d.958) - King of Leinster, ancestor",
+      "Toirdhealbhach O'Toole (d.1542) - Lord of the O'Tooles, submitted to Henry VIII",
+      "Art O'Toole (16th century) - Client of FitzGerald Earls of Kildare"
+    ]
+  },
+  {
+    "clan_name": "MacQuillan",
+    "origin": "Ulster (Antrim)",
+    "original_motto": "Fortiter et Fideliter",
+    "motto_language": "Latin",
+    "english_translation": "Bravely and faithfully",
+    "dynasty": "Hiberno-Norman (possibly from de Mandeville)",
+    "founding_era": "13th century (established in Route by 1460s)",
+    "chiefs_seat": "Dunluce Castle, County Antrim",
+    "surname_irish": "Mac Uighilín",
+    "principal_territory": "The Route (North Antrim coast from River Bann to River Bush)",
+    "notable_figures": [
+      "Sincin Mór MacQuillan (c.1390-1449) - Consolidated clan power as chief",
+      "Stephen MacQuillan (14th century) - Mercenary leader, established Route territory",
+      "Various MacQuillan chiefs who fought O'Cahan and eventually fell to MacDonnells (1559)"
+    ]
+  },
+  {
+    "clan_name": "O'Hanlon",
+    "origin": "Armagh (Ulster)",
+    "original_motto": "Fortis et Hospitalis",
+    "motto_language": "Latin",
+    "english_translation": "Strong and hospitable",
+    "dynasty": "Airgialla (Descendants of Colla da Crioch)",
+    "founding_era": "4th century (from Colla da Crioch), established in Orior 13th century",
+    "chiefs_seat": "Tandragee Castle, County Armagh (later seized by Crown)",
+    "surname_irish": "Ó hAnluain",
+    "principal_territory": "Orior (eastern County Armagh, parts of Louth and Down)",
+    "notable_figures": [
+      "Echmarcach O'Hanlon (13th century) - Consolidated Orior territory as power base",
+      "Redmond O'Hanlon (1640s-1681) - Famous rapparee leader after Cromwellian confiscations",
+      "Flaithbheartach Ua hAnluain (d.983) - First recorded O'Hanlon chief",
+      "Various hereditary standard bearers of Ulster"
+    ]
+  },
+  {
+    "clan_name": "MacGennis",
+    "origin": "Down (Ulster)",
+    "original_motto": "Virtus et Honor",
+    "motto_language": "Latin",
+    "english_translation": "Virtue and honor",
+    "dynasty": "Uíbh Eachach Cobha",
+    "founding_era": "12th century (replaced Ui hAitidhe as chiefs by 1153)",
+    "chiefs_seat": "Rathfriland Castle, County Down; Dundrum Castle",
+    "surname_irish": "Mac Aonghusa",
+    "principal_territory": "Iveagh (over half of modern County Down by 16th century)",
+    "notable_figures": [
+      "Arthur MacGuinness, 1st Viscount Iveagh (1623) - Created by King James I",
+      "Aedh Mór MacGennis (1153) - Early chief, witnessed Newry Abbey charter",
+      "Art MacGennis (d.1380) - Lord of Iveagh, imprisoned by Earl of March",
+      "Various MacGennis branches: Castlewellan, Corgary, Kilwarlin, Rathfriland"
+    ]
+  },
+  {
+    "clan_name": "MacDonnell",
+    "origin": "Scottish settlement (Ulster - Antrim)",
+    "original_motto": "Per Mare Per Terras",
+    "motto_language": "Latin",
+    "english_translation": "By sea and by land",
+    "dynasty": "Clan Donald (Clann Somhairle)",
+    "founding_era": "14th century migration, dominant from 16th century",
+    "chiefs_seat": "Dunluce Castle (seized from MacQuillan), Glenarm Castle",
+    "surname_irish": "Mac Domhnaill",
+    "principal_territory": "Glens of Antrim, the Route (seized from MacQuillan)",
+    "notable_figures": [
+      "Sorley Boy MacDonnell (1505-1590) - Established clan in Antrim, 'Yellow-haired Somerled'",
+      "Randal MacDonnell, 1st Earl of Antrim (1620) - Son of Sorley Boy",
+      "James MacDonnell (d.1565) - Lord of Isla and Cantire, killed by Shane O'Neill",
+      "John Mór MacDonald - Married Margery Bisset, foundation of Antrim claims"
+    ]
+  },
+  {
+    "clan_name": "O'Cahan",
+    "origin": "Londonderry (Ulster)",
+    "original_motto": "Ar nDúchas",
+    "motto_language": "Irish Gaelic",
+    "english_translation": "Our heritage",
+    "dynasty": "Cenél nEógain (Northern Uí Néill)",
+    "founding_era": "12th century (Raghnall O'Cahan, first recorded chief 1138)",
+    "chiefs_seat": "Dungiven Castle; Limavady; Dunseverick Castle",
+    "surname_irish": "Ó Catháin",
+    "principal_territory": "O'Cahan's Country (modern Co. Londonderry, from R. Bann to R. Foyle)",
+    "notable_figures": [
+      "Donnell Ballagh O'Cahan (d.1617) - Last great chief, held in Tower of London",
+      "Raghnall O'Cahan (d.1138) - First recorded chief, Lord of Creeve and Keenaght",
+      "Cumee na Gall O'Cahan (13th century) - Important medieval chief",
+      "Rory O'Cahan (16th century) - Father of Donnell Ballagh, vassal to O'Neill"
+    ]
+  },
+  {
+    "clan_name": "MacAlister",
+    "origin": "Ulster (Scottish settlement)",
+    "original_motto": "Fortiter",
+    "motto_language": "Latin",
+    "english_translation": "Bravely",
+    "dynasty": "Clan Donald (Scottish)",
+    "founding_era": "15th-16th century (Scottish settlement period)",
+    "chiefs_seat": "Loup Castle, County Antrim",
+    "surname_irish": "Mac Alasdair",
+    "principal_territory": "Loup territory, North Antrim",
+    "notable_figures": [
+      "Alasdair Mór - Ancestor, son of Domhnall of Islay",
+      "Various MacAlister chiefs who served as gallowglass"
+    ]
+  },
+  {
+    "clan_name": "O'Hara",
+    "origin": "Sligo (Connacht)",
+    "original_motto": "Fortitudine Vincit",
+    "motto_language": "Latin",
+    "english_translation": "He conquers by fortitude",
+    "dynasty": "Uí Fiachrach Muaidhe",
+    "founding_era": "10th century",
+    "chiefs_seat": "Coopershill, County Sligo",
+    "surname_irish": "Ó hEaghra",
+    "principal_territory": "Leyny (North Sligo), parts of Mayo",
+    "notable_figures": [
+      "Various O'Hara chiefs of Leyny",
+      "Cormac O'Hara - Medieval chief"
+    ]
+  },
+  {
+    "clan_name": "O'Gara",
+    "origin": "Sligo/Roscommon (Connacht)",
+    "original_motto": "Fidelis et Audax",
+    "motto_language": "Latin",
+    "english_translation": "Faithful and bold",
+    "dynasty": "Uí Fiachrach",
+    "founding_era": "11th century",
+    "chiefs_seat": "Moygara Castle, County Sligo",
+    "surname_irish": "Ó Gadhra",
+    "principal_territory": "Moygara (parts of Sligo and Roscommon)",
+    "notable_figures": [
+      "Fedlimid O'Gara (17th century) - Historian and patron of learning",
+      "Various O'Gara chiefs of Moygara"
+    ]
+  },
+  {
+    "clan_name": "MacFirbis",
+    "origin": "Sligo (Connacht)",
+    "original_motto": "Scripta Manent",
+    "motto_language": "Latin",
+    "english_translation": "Written things remain",
+    "dynasty": "Hereditary historians and genealogists",
+    "founding_era": "13th century (as hereditary historians)",
+    "chiefs_seat": "Lackan, County Sligo",
+    "surname_irish": "Mac Fhirbhisigh",
+    "principal_territory": "Lackan area, County Sligo",
+    "notable_figures": [
+      "Dubhaltach MacFirbisigh (1585-1670) - Great Irish genealogist and historian",
+      "Giolla Íosa Mór MacFirbisigh (d.1301) - Historian",
+      "Various hereditary historians to O'Brien kings"
+    ]
+  },
+  {
+    "clan_name": "O'Cleary",
+    "origin": "Galway/Donegal",
+    "original_motto": "Virtus et Scientia",
+    "motto_language": "Latin",
+    "english_translation": "Virtue and knowledge",
+    "dynasty": "Uí Fiachrach (Connacht branch)",
+    "founding_era": "11th century",
+    "chiefs_seat": "Kilbarron, County Donegal (hereditary historians)",
+    "surname_irish": "Ó Cléirigh",
+    "principal_territory": "Tireragh, County Sligo; Kilbarron, Donegal",
+    "notable_figures": [
+      "Mícheál Ó Cléirigh (1590-1643) - Chief compiler of Annals of the Four Masters",
+      "Lughaidh Ó Cléirigh (d.1595) - Historian",
+      "Various hereditary historians and ollaves"
+    ]
+  },
+  {
+    "clan_name": "O'Moriarty",
+    "origin": "Kerry (Munster)",
+    "original_motto": "Virtus Sola Nobilitas",
+    "motto_language": "Latin",
+    "english_translation": "Virtue alone is nobility",
+    "dynasty": "Eóganachta Locha Léin",
+    "founding_era": "11th century",
+    "chiefs_seat": "Castlemaine area, County Kerry",
+    "surname_irish": "Ó Muircheartaigh",
+    "principal_territory": "Castlemaine district, North Kerry",
+    "notable_figures": [
+      "Various O'Moriarty brehons (hereditary lawyers)",
+      "David Moriarty (1814-1877) - Bishop of Kerry"
+    ]
+  },
+  {
+    "clan_name": "MacElligott",
+    "origin": "Kerry (Munster)",
+    "original_motto": "Pro Rege et Patria",
+    "motto_language": "Latin",
+    "english_translation": "For king and country",
+    "dynasty": "Eóganachta",
+    "founding_era": "12th century",
+    "chiefs_seat": "Ballyelligott, County Kerry",
+    "surname_irish": "Mac Uileagóid",
+    "principal_territory": "North Kerry, around Listowel and Ballybunion",
+    "notable_figures": [
+      "Various MacElligott knights and soldiers",
+      "Roger MacElligott - Medieval chief"
+    ]
+  },
+  {
+    "clan_name": "O'More",
+    "origin": "Laois (Leinster)",
+    "original_motto": "In Utrumque Paratus",
+    "motto_language": "Latin",
+    "english_translation": "Prepared for either",
+    "dynasty": "Laigin",
+    "founding_era": "11th century",
+    "chiefs_seat": "Dunamase Castle, County Laois",
+    "surname_irish": "Ó Mórdha",
+    "principal_territory": "Laois (Queen's County), Kildare borders",
+    "notable_figures": [
+      "Owny MacRory O'More (d.1600) - Rebel leader against plantation",
+      "Rory Og O'More (1592-1652) - Leader of 1641 Rebellion",
+      "Various O'More chiefs who resisted English plantation"
+    ]
+  },
+  {
+    "clan_name": "MacKeogh",
+    "origin": "Westmeath/Roscommon",
+    "original_motto": "Spes Tutissima Coelis",
+    "motto_language": "Latin",
+    "english_translation": "The safest hope is in heaven",
+    "dynasty": "Uí Maine (Connacht branch)",
+    "founding_era": "12th century",
+    "chiefs_seat": "Moydow Castle, County Longford area",
+    "surname_irish": "Mac Eochaidh",
+    "principal_territory": "Parts of Westmeath, Roscommon, Longford",
+    "notable_figures": [
+      "Myles MacKeogh (1840-1876) - Fought at Battle of Little Bighorn",
+      "Various MacKeogh chiefs of Ui Maine territory"
+    ]
+  },
+  {
+    "clan_name": "O'Madden",
+    "origin": "Galway (Connacht)",
+    "original_motto": "Spes Mea Christus",
+    "motto_language": "Latin",
+    "english_translation": "Christ is my hope",
+    "dynasty": "Uí Maine (Síol Anmchadha)",
+    "founding_era": "11th century",
+    "chiefs_seat": "Longford Castle, Galway; Madden's Castle",
+    "surname_irish": "Ó Madaidh",
+    "principal_territory": "Síol Anmchadha territory, East Galway",
+    "notable_figures": [
+      "Various O'Madden chiefs of Síol Anmchadha",
+      "John O'Madden - 16th century chief"
+    ]
+  },
+  {
+    "clan_name": "de Lacy",
+    "origin": "Norman (Meath/Ulster)",
+    "original_motto": "Virile Virtute Vici",
+    "motto_language": "Latin",
+    "english_translation": "I conquered by manly virtue",
+    "dynasty": "Anglo-Norman",
+    "founding_era": "1172 (Norman invasion period)",
+    "chiefs_seat": "Trim Castle, County Meath; Carrickfergus Castle, Antrim",
+    "surname_irish": "de Léis",
+    "principal_territory": "Kingdom of Meath (Lacy Lordship), Earldom of Ulster",
+    "notable_figures": [
+      "Hugh de Lacy (d.1186) - Lord of Meath, built Trim Castle",
+      "Walter de Lacy (d.1241) - Lord of Meath",
+      "Hugh de Lacy, Earl of Ulster (d.1242)",
+      "Various Lords of Meath and Ulster"
+    ]
+  },
+  {
+    "clan_name": "Plunkett",
+    "origin": "Norman (Meath/Dublin)",
+    "original_motto": "Festina Lente",
+    "motto_language": "Latin",
+    "english_translation": "Make haste slowly",
+    "dynasty": "Anglo-Norman",
+    "founding_era": "13th century (post-Norman settlement)",
+    "chiefs_seat": "Killeen Castle, County Meath; Dunsany Castle",
+    "surname_irish": "Pluincéid",
+    "principal_territory": "Fingal (North Dublin), parts of Meath and Louth",
+    "notable_figures": [
+      "St. Oliver Plunkett (1625-1681) - Archbishop of Armagh, martyr",
+      "Christopher Plunkett, 2nd Earl of Fingall (1649-1718)",
+      "Various Lords of Fingal and Dunsany",
+      "Patrick Plunkett - 12th century ancestor"
+    ]
+  },
+  {
+    "clan_name": "MacCloskey",
+    "origin": "Derry/Donegal (Ulster)",
+    "original_motto": "In Hoc Signo Vinces",
+    "motto_language": "Latin",
+    "english_translation": "In this sign you will conquer",
+    "dynasty": "Cenél Conaill",
+    "founding_era": "13th century",
+    "chiefs_seat": "Traditional seats in Donegal",
+    "surname_irish": "Mac Bhloscaidh",
+    "principal_territory": "Parts of Donegal and Londonderry",
+    "notable_figures": [
+      "Various hereditary coarbs (church successors)",
+      "John Cardinal McCloskey (1810-1885) - First American Cardinal"
+    ]
+  },
+  {
+    "clan_name": "O'Boyle",
+    "origin": "Donegal (Ulster)",
+    "original_motto": "Buaidh nó Bás",
+    "motto_language": "Irish Gaelic",
+    "english_translation": "Victory or death",
+    "dynasty": "Cenél Conaill",
+    "founding_era": "12th century",
+    "chiefs_seat": "Castles in northwest Donegal",
+    "surname_irish": "Ó Baoighill",
+    "principal_territory": "Tír Ainmhireach (northwest Donegal coast)",
+    "notable_figures": [
+      "Various O'Boyle chiefs of northwest Donegal",
+      "Donal O'Boyle - 16th century chief"
+    ]
+  }
+]

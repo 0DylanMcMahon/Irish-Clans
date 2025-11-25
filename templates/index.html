@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="referrer" content="no-referrer">
+    <title>Irish Clans - Discover Your Clan Legacy</title>
+    
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@300;400;700&family=Open+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <!-- Header -->
+    <header class="hero-section">
+        <div class="container">
+            <div class="row justify-content-center text-center">
+                <div class="col-lg-8">
+                    <h1 class="hero-title">
+                        <i class="fas fa-crown text-gold me-3"></i>
+                        Irish Clans
+                    </h1>
+                    <p class="hero-subtitle">Discover the rich legacy of Irish clans and explore your ancestral heritage</p>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="container my-5">
+        <!-- Search Section -->
+        <section class="search-section mb-5">
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div class="search-card">
+                        <h2 class="section-title text-center mb-4">
+                            <i class="fas fa-search text-gold me-2"></i>
+                            Find Your Clan
+                        </h2>
+                        
+                        <div class="input-group mb-3">
+                            <input type="text" 
+                                   id="searchInput" 
+                                   class="form-control search-input" 
+                                   placeholder="Enter clan name (e.g., O'Brien, McMahon, Kelly)..."
+                                   autocomplete="off">
+                            <button class="btn btn-primary search-btn" id="searchBtn">
+                                <i class="fas fa-search"></i>
+                                Search
+                            </button>
+                        </div>
+                        
+                        <!-- Search suggestions dropdown -->
+                        <div id="searchSuggestions" class="search-suggestions"></div>
+                        
+                        <div class="text-center mt-3">
+                            <button class="btn btn-outline-secondary random-btn" id="randomBtn">
+                                <i class="fas fa-dice text-gold me-2"></i>
+                                Discover Random Clan
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Loading State -->
+        <div id="loadingState" class="text-center my-5" style="display: none;">
+            <div class="spinner-border text-primary" role="status">
+                <span class="visually-hidden">Loading...</span>
+            </div>
+            <p class="mt-3 text-muted">Searching for clan information...</p>
+        </div>
+
+        <!-- Error State -->
+        <div id="errorState" class="alert alert-danger" style="display: none;" role="alert">
+            <h4 class="alert-heading">
+                <i class="fas fa-exclamation-triangle me-2"></i>
+                Clan Not Found
+            </h4>
+            <p id="errorMessage" class="mb-0"></p>
+        </div>
+
+        <!-- Clan Information Display -->
+        <section id="clanDisplay" class="clan-display" style="display: none;">
+            <div class="row justify-content-center">
+                <div class="col-lg-10">
+                    <div class="clan-card">
+                        <div class="row g-4">
+                            <!-- Coat of Arms -->
+                            <div class="col-md-4 text-center">
+                                <div id="coatOfArmsContainer" class="coat-of-arms-container">
+                                    <img id="clanCoatOfArms"
+                                         src=""
+                                         alt="Clan Coat of Arms"
+                                         class="coat-of-arms"
+                                         referrerpolicy="no-referrer"
+                                         crossorigin="anonymous"
+                                         onerror="this.src='data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjAwIiBoZWlnaHQ9IjIwMCIgdmlld0JveD0iMCAwIDIwMCAyMDAiIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+CjxyZWN0IHdpZHRoPSIyMDAiIGhlaWdodD0iMjAwIiBmaWxsPSIjMUU1RTIwIi8+CjxwYXRoIGQ9Ik0xMDAgNTBMMTUwIDEwMEgxMDBIMTAwTDUwIDEwMEwxMDAgNTBaIiBmaWxsPSIjRkZDMTA3Ii8+CjxjaXJjbGUgY3g9IjEwMCIgY3k9IjEzMCIgcj0iMjAiIGZpbGw9IiNGRkMxMDciLz4KPHN2Zz4K'">
+                                </div>
+                            </div>
+                            
+                            <!-- Clan Information -->
+                            <div class="col-md-8">
+                                <div class="clan-info">
+                                    <h2 id="clanName" class="clan-name"></h2>
+                                    
+                                    <div class="clan-details">
+                                        <!-- Basic Information Row -->
+                                        <div class="row mb-3">
+                                            <div class="col-md-6">
+                                                <div class="detail-item">
+                                                    <h6><i class="fas fa-map-marker-alt text-gold me-2"></i>Origin</h6>
+                                                    <p id="clanOrigin" class="mb-2"></p>
+                                                </div>
+                                                <div class="detail-item">
+                                                    <h6><i class="fas fa-crown text-gold me-2"></i>Dynasty</h6>
+                                                    <p id="clanDynasty" class="mb-2"></p>
+                                                </div>
+                                                <div class="detail-item">
+                                                    <h6><i class="fas fa-calendar text-gold me-2"></i>Founded</h6>
+                                                    <p id="clanFoundingEra" class="mb-2"></p>
+                                                </div>
+                                            </div>
+                                            <div class="col-md-6">
+                                                <div class="detail-item">
+                                                    <h6><i class="fas fa-language text-gold me-2"></i>Irish Name</h6>
+                                                    <p id="clanSurnameIrish" class="mb-2"></p>
+                                                </div>
+                                                <div class="detail-item">
+                                                    <h6><i class="fas fa-home text-gold me-2"></i>Chiefs Seat</h6>
+                                                    <p id="clanChiefsSeat" class="mb-2"></p>
+                                                </div>
+                                                <div class="detail-item">
+                                                    <h6><i class="fas fa-globe text-gold me-2"></i>Territory</h6>
+                                                    <p id="clanPrincipalTerritory" class="mb-2"></p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        
+                                        <div class="detail-item mb-3">
+                                            <h5>
+                                                <i class="fas fa-scroll text-gold me-2"></i>
+                                                Motto
+                                            </h5>
+                                            <p id="clanMotto" class="motto-text"></p>
+                                        </div>
+                                        
+                                        <div class="detail-item mb-3">
+                                            <h5>
+                                                <i class="fas fa-book text-gold me-2"></i>
+                                                History
+                                            </h5>
+                                            <p id="clanDescription"></p>
+                                        </div>
+                                        
+                                        <div class="detail-item mb-3">
+                                            <h5>
+                                                <i class="fas fa-users text-gold me-2"></i>
+                                                Notable Figures
+                                            </h5>
+                                            <div id="clanNotableFigures"></div>
+                                        </div>
+                                        
+                                        <div class="clan-source mt-3">
+                                            <small class="text-muted">
+                                                <i class="fas fa-info-circle me-1"></i>
+                                                Source: <span id="clanSource"></span>
+                                            </small>
+                                            <a id="wikipediaLink" href="#" target="_blank" class="btn btn-sm btn-outline-primary ms-2" style="display: none;">
+                                                <i class="fab fa-wikipedia-w me-1"></i>
+                                                View on Wikipedia
+                                            </a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Welcome Message -->
+        <section id="welcomeMessage" class="welcome-section text-center">
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div class="welcome-card">
+                        <i class="fas fa-castle text-gold mb-3" style="font-size: 3rem;"></i>
+                        <h3 class="welcome-title">Welcome to Irish Clans</h3>
+                        <p class="welcome-text">
+                            Embark on a journey through Ireland's rich clan heritage. Search for your family name above, 
+                            or click "Discover Random Clan" to explore the fascinating stories of Irish noble families 
+                            and their centuries-old traditions.
+                        </p>
+                        <div class="feature-list mt-4">
+                            <div class="row g-3">
+                                <div class="col-md-4">
+                                    <div class="feature-item">
+                                        <i class="fas fa-shield-alt text-gold mb-2"></i>
+                                        <h6>Coat of Arms</h6>
+                                        <small>Authentic heraldic symbols</small>
+                                    </div>
+                                </div>
+                                <div class="col-md-4">
+                                    <div class="feature-item">
+                                        <i class="fas fa-history text-gold mb-2"></i>
+                                        <h6>Rich History</h6>
+                                        <small>Centuries of clan stories</small>
+                                    </div>
+                                </div>
+                                <div class="col-md-4">
+                                    <div class="feature-item">
+                                        <i class="fas fa-globe text-gold mb-2"></i>
+                                        <h6>Origins</h6>
+                                        <small>Ancestral homelands</small>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer mt-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 text-center">
+                    <p class="footer-text">
+                        <i class="fas fa-heart text-gold me-2"></i>
+                        Celebrating Irish heritage with respect and authenticity
+                        <i class="fas fa-shamrock text-gold ms-2"></i>
+                    </p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- No JavaScript Fallback -->
+    <noscript>
+        <style>
+            .search-suggestions { display: none !important; }
+            #randomBtn { display: none !important; }
+            #welcomeMessage { display: block !important; }
+            .no-js-message {
+                background-color: #fff3cd;
+                border: 1px solid #ffeaa7;
+                color: #856404;
+                padding: 1rem;
+                border-radius: 8px;
+                margin: 1rem 0;
+                text-align: center;
+            }
+        </style>
+        <div class="no-js-message">
+            <strong>JavaScript is disabled.</strong> 
+            For the best experience with search suggestions and random clan discovery, please enable JavaScript.
+            You can still manually search for clans using the form above.
+        </div>
+    </noscript>
+    
+    <!-- Add no-js class detection -->
+    <script>document.documentElement.classList.remove('no-js');</script>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- Custom JavaScript -->
+    <script src="{{ url_for('static', filename='js/app.js') }}"></script>
+</body>
+</html>
